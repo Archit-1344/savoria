@@ -1,0 +1,71 @@
+.navbar{
+    position:sticky;
+    top:0;
+    z-index:1000;
+
+    background:var(--secondary);
+
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+
+    padding:18px 8%;
+
+    box-shadow:0 5px 15px var(--shadow);
+}
+
+.logo{
+
+    font-size:2rem;
+
+    font-family:'Cormorant Garamond',serif;
+
+    color:var(--background);
+
+    font-weight:700;
+}
+
+.nav-links{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:35px;
+}
+
+.nav-links a{
+
+    color:var(--background);
+
+    transition:.3s;
+
+    font-weight:500;
+}
+
+.nav-links a:hover{
+
+    color:var(--accent);
+}
+
+.login-btn{
+
+    padding:10px 20px;
+
+    border:none;
+
+    border-radius:8px;
+
+    background:var(--primary);
+
+    color:white;
+
+    transition:.3s;
+}
+
+.login-btn:hover{
+
+    background:var(--accent);
+
+    color:var(--text);
+}

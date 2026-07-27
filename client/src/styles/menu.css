@@ -1,0 +1,110 @@
+.menu-page{
+    width:min(1200px,90%);
+    margin:40px auto;
+}
+
+.menu-page h1{
+    color:var(--secondary);
+    margin-bottom:35px;
+    font-size:3rem;
+}
+
+.menu-form{
+    display:grid;
+    grid-template-columns:2fr 1fr 1fr auto;
+    gap:15px;
+    margin-bottom:35px;
+}
+
+.menu-form input{
+    padding:15px;
+    border:none;
+    border-radius:10px;
+    font-size:16px;
+    box-shadow:0 8px 20px var(--shadow);
+}
+
+.menu-form button{
+    background:var(--primary);
+    color:white;
+    border:none;
+    border-radius:10px;
+    padding:15px 25px;
+    font-weight:600;
+    cursor:pointer;
+}
+
+.menu-table{
+    width:100%;
+    border-collapse:collapse;
+    background:white;
+    border-radius:15px;
+    overflow:hidden;
+    box-shadow:0 8px 20px var(--shadow);
+}
+
+.menu-table th{
+    background:var(--secondary);
+    color:white;
+    padding:18px;
+}
+
+.menu-table td{
+    padding:18px;
+    border-bottom:1px solid #eee;
+}
+
+.menu-table tr:hover{
+    background:#faf6f2;
+}
+
+.toggle-btn{
+    background:var(--success);
+    color:white;
+    border:none;
+    padding:10px 18px;
+    border-radius:8px;
+    cursor:pointer;
+    margin-right:10px;
+}
+
+.delete-btn{
+    background:#d32f2f;
+    color:white;
+    border:none;
+    padding:10px 18px;
+    border-radius:8px;
+    cursor:pointer;
+}
+.search-box{
+    width:100%;
+    padding:14px;
+    margin-bottom:20px;
+    border:none;
+    border-radius:10px;
+    box-shadow:0 8px 20px var(--shadow);
+    font-size:16px;
+}
+.edit-btn,
+.save-btn{
+   background:var(--secondary);
+    color:white;
+    border:none;
+    padding:8px 14px;
+    border-radius:8px;
+    cursor:pointer;
+    transition:.3s;
+}
+
+.edit-btn:hover,
+.save-btn:hover{
+    background:var(--primary);
+}
+
+.menu-table input{
+    width:100%;
+    padding:8px;
+    border:1px solid #ddd;
+    border-radius:6px;
+    font-size:14px;
+}

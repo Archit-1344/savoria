@@ -1,0 +1,36 @@
+.home{
+
+    min-height:90vh;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    flex-direction:column;
+
+    text-align:center;
+}
+
+.home h1{
+
+    font-size:4rem;
+
+    font-family:'Cormorant Garamond',serif;
+
+    color:var(--secondary);
+
+    margin-bottom:20px;
+}
+
+.home p{
+
+    width:700px;
+
+    max-width:90%;
+
+    line-height:1.8;
+
+    color:#555;
+}
